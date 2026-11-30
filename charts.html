@@ -11,23 +11,25 @@
         <h3><a href="index.html">Home Page</a> - <a href="analysis.html">Analysis Page</a> - <a href="charts.html">Charts Page</a> - <a href="results.html">Results Page</a></h3>
     </header>
     
-    <h1>HU Lifestyle Survey</h1>   
+    <h1 class="chart">HU Lifestyle Survey</h1>   
 
     <h2 style="text-align: center;">Stepcount Across Different Halls</h2>
     <div style="width: 1000px; max-width: 75%; margin: auto;">
         <canvas id="StepBar"></canvas>
     </div>
 	
-    <h2 style="text-align: center;">Wright Hall: Event Participation</h2>
+    <div class="split">
 
-	<div style="width: 750px; max-width: 75%; margin: auto;">
-        <canvas id="EventPie"></canvas>
-    </div>
+        <div>
+            <h2 style="text-align: center;">Wright Hall: Event Participation</h2>
+            <canvas id="EventPie"></canvas>
+        </div>
 
-    <h2 style="text-align: center;">Baker Hall: Event Participation</h2>
 
-	<div style="width: 750px; max-width: 75%; margin: auto;">
-        <canvas id="EventPie2"></canvas>
+        <div>
+            <h2 style="text-align: center;">Baker Hall: Event Participation</h2>
+            <canvas id="EventPie2"></canvas>
+        </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>

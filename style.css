@@ -8,17 +8,27 @@ h1 {
  color: #15BB15;
 }
 
+h1.chart {
+ text-align: center;
+}
+
+h2 {
+ font-family: "Verdana", Arial, sans-serif;
+ font-size: 18pt;
+}
+
+hr {
+ color: red;
+}
+
 p {
  color:black;
  font-size:14pt;
-}
-ol {
- list-style: upper-roman;
- color: #eb3434;
+ font-family: "Georgia", serif;
 }
 
 body {
- background-color:#DFDFDF;
+ background-color:#FFFFFF;
 }
 
 header {
@@ -28,4 +38,14 @@ header {
 ul {
  color:black;
  font-size:14pt;
+}
+
+.split {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.split div {
+  width: 40%;
 }
